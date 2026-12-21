@@ -7,7 +7,7 @@ to customize your environment in the
 
 The template is designed to:
 
-* Configure pre-existing virtual machines running Ubuntu 22, with a minimum recommended 64GB of RAM and 1TB+ of storage, such that they:
+* Configure pre-existing virtual machines running Ubuntu 22 or 24, with a minimum recommended 32GB of RAM and 1024GB of storage, such that they:
 
   * Install and configure the [EUMETCast Terrestrial](https://user.eumetsat.int/data-access/eumetcast-terrestrial) client over [Automatic Multicast Tunnelling (AMT)](https://gitlab.eumetsat.int/open-source/amt)
   * Deploy the TelliCast terrestrial receiver runtime
@@ -111,7 +111,6 @@ Third-party components used in the resulting environment.
 | Component | Home URL |
 |------|---------|
 | libc6:i386                   | https://packages.debian.org/sid/i386/libc6/download |
-| libncurses5:i386             | https://packages.debian.org/bullseye/i386/libncurses5/download |
 | libstdc++6:i386              | https://packages.debian.org/sid/i386/libstdc++6/download  |
 | netfilter-persistent         | https://packages.debian.org/bullseye/netfilter-persistent  |
 | amt                          | https://gitlab.eumetsat.int/open-source/amt |
