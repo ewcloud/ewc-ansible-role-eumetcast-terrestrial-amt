@@ -11,8 +11,8 @@
 - name: Verify Linux distribution
   ansible.builtin.assert:
     that:
-      - ansible_facts['distribution'] == 'Ubuntu' and ansible_facts['distribution_major_version'] in ['22']
-    fail_msg: "Supports Ubuntu-22. Detected: {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_major_version'] }}."
+      - ansible_facts['distribution'] == 'Ubuntu' and ansible_facts['distribution_major_version'] in ['24', '22']
+    fail_msg: "Supports Ubuntu 24 or 22. Detected: {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_major_version'] }}"
     success_msg: "Running supported {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_major_version'] }} distribution."
 
 - name: Ensure client group exists
@@ -84,7 +84,6 @@
   ansible.builtin.apt:
     name:
       - libc6:i386
-      - libncurses5:i386
       - libstdc++6:i386
       - iptables-persistent
     state: present
@@ -306,7 +305,6 @@
   ansible.builtin.debug:
     msg:
       - "libc6:i386: {{ ansible_facts.packages['libc6:i386'][0].version }}"
-      - "libncurses5:i386: {{ ansible_facts.packages['libncurses5:i386'][0].version }}"
       - "libstdc++6:i386: {{ ansible_facts.packages['libstdc++6:i386'][0].version }}"
       - "iptables-persistent: {{ ansible_facts.packages['iptables-persistent'][0].version }}"
       - "amt: {{ ansible_facts.packages['amt'][0].version }}"
