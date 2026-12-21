@@ -3,6 +3,13 @@
 All notable changes to this project are documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.4.1](https://github.com/ewcloud/ewc-ansible-role-eumetcast-terrestrial-amt/compare/1.4.0...1.4.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* Re-enable Ubuntu 24 support ([#15](https://github.com/ewcloud/ewc-ansible-role-eumetcast-terrestrial-amt/issues/15)) ([c71bb2e](https://github.com/ewcloud/ewc-ansible-role-eumetcast-terrestrial-amt/commit/c71bb2e1e7682b1830da221d254a3a3ba34b9c47))
+
 # [1.4.0](https://github.com/ewcloud/ewc-ansible-role-eumetcast-terrestrial-amt/compare/1.3.0...1.4.0) (2026-11-11)
 
 
